@@ -2,7 +2,7 @@
 
 Modern Laravel 12 app for food court order management with roles: Customer, Vendor, Cashier, Admin.
 
-Status: In Progress
+Status: Still In Progress
 
 ## Features
 - Multi-vendor cart/checkout (Midtrans payments)
@@ -13,7 +13,7 @@ Status: In Progress
 
 ## Production Deployment
 
-### 1. Server Setup (Ubuntu VPS e.g. DigitalOcean $6/mo)
+### 1. Server Setup (Ubuntu VPS e.g.)
 ```
 apt update
 apt install nginx mysql-server php8.2-fpm php8.2-mysql redis-server composer
