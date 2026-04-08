@@ -2,6 +2,8 @@
 
 Modern Laravel 12 app for food court order management with roles: Customer, Vendor, Cashier, Admin.
 
+Status: In Progress
+
 ## Features
 - Multi-vendor cart/checkout (Midtrans payments)
 - Role-based dashboards
@@ -78,5 +80,3 @@ certbot --nginx -d yourdomain.com
 php artisan test
 curl https://yourdomain.com/up  # Health check
 ```
-
-Ready for production! 🚀
